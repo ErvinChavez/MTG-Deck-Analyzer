@@ -54,6 +54,7 @@ def summarize_card(card):
         "mana_value": card["cmc"],
         "type": card["type_line"],
         "price": get_price(card),
+        "colors": "".join(card.get("color_identity", [])),
     }
 
 def print_card(summary):
