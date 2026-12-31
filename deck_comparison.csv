@@ -1,0 +1,176 @@
+﻿deck,name,quantity,mana_cost,mana_value,type,colors,price,main_type,curve_bucket,total_value
+omo,"Omo, Queen of Vesuva",1,{2}{G/U},3.0,Legendary Creature — Shapeshifter Noble,GU,0.36,Creature,3,0.36
+omo,Absorb Identity,1,{1}{U},2.0,Instant,U,0.23,Instant,2,0.23
+omo,Acidic Slime,1,{3}{G}{G},5.0,Creature — Ooze,G,0.37,Creature,5,0.37
+omo,Aetherspouts,1,{3}{U}{U},5.0,Instant,U,0.67,Instant,5,0.67
+omo,Apex Devastator,1,{8}{G}{G},10.0,Creature — Chimera Hydra,G,8.31,Creature,7+,8.31
+omo,Arcane Signet,1,{2},2.0,Artifact,,0.55,Artifact,2,0.55
+omo,Avenger of Zendikar,1,{5}{G}{G},7.0,Creature — Elemental,G,0.7,Creature,7+,0.7
+omo,Basilisk Gate,1,,0.0,Land — Gate,,0.32,Land,Land,0.32
+omo,Beast Within,1,{2}{G},3.0,Instant,G,0.99,Instant,3,0.99
+omo,Breeding Pool,1,,0.0,Land — Forest Island,GU,6.3,Land,Land,6.3
+omo,Burgeoning,1,{G},1.0,Enchantment,G,36.56,Enchantment,1,36.56
+omo,Cloudpost,1,,0.0,Land — Locus,,0.3,Land,Land,0.3
+omo,Collective Restraint,1,{3}{U},4.0,Enchantment,U,11.89,Enchantment,4,11.89
+omo,Collector Ouphe,1,{1}{G},2.0,Creature — Ouphe,G,2.26,Creature,2,2.26
+omo,Command Tower,1,,0.0,Land,,0.24,Land,Land,0.24
+omo,Dark Depths,1,,0.0,Legendary Snow Land,,4.14,Land,Land,4.14
+omo,Descendants' Path,1,{2}{G},3.0,Enchantment,G,1.23,Enchantment,3,1.23
+omo,Dreamroot Cascade,1,,0.0,Land,GU,1.57,Land,Land,1.57
+omo,Drown in Dreams,1,{X}{2}{U},3.0,Instant,U,1.11,Instant,3,1.11
+omo,Dryad of the Ilysian Grove,1,{2}{G},3.0,Enchantment Creature — Nymph Dryad,G,11.23,Creature,3,11.23
+omo,"Eladamri, Korvecdal",1,{1}{G}{G},3.0,Legendary Creature — Elf Warrior,G,7.53,Creature,3,7.53
+omo,Elvish Rejuvenator,1,{2}{G},3.0,Creature — Elf Druid,G,0.23,Creature,3,0.23
+omo,Expedition Map,1,{1},1.0,Artifact,,1.65,Artifact,1,1.65
+omo,Feline Sovereign,1,{2}{G},3.0,Creature — Cat,G,2.37,Creature,3,2.37
+omo,Finale of Devastation,1,{X}{G}{G},2.0,Sorcery,G,32.47,Sorcery,2,32.47
+omo,Finale of Revelation,1,{X}{U}{U},2.0,Sorcery,U,0.51,Sorcery,2,0.51
+omo,Flooded Grove,1,,0.0,Land,GU,0.34,Land,Land,0.34
+omo,Forest,3,,0.0,Basic Land — Forest,G,,Land,Land,
+omo,Galerider Sliver,1,{U},1.0,Creature — Sliver,U,5.14,Creature,1,5.14
+omo,Growth Spiral,1,{G}{U},2.0,Instant,GU,0.3,Instant,2,0.3
+omo,Hashep Oasis,1,,0.0,Land — Desert,G,0.25,Land,Land,0.25
+omo,Herald of Hoofbeats,1,{3}{U},4.0,Creature — Human Knight,U,4.52,Creature,4,4.52
+omo,Hidden Cataract,1,,0.0,Land — Cave,U,0.24,Land,Land,0.24
+omo,Hidden Nursery,1,,0.0,Land — Cave,G,0.2,Land,Land,0.2
+omo,Horizon of Progress,1,,0.0,Land,,7.97,Land,Land,7.97
+omo,Hour of Promise,1,{4}{G},5.0,Sorcery,G,0.34,Sorcery,5,0.34
+omo,Hydra Broodmaster,1,{4}{G}{G},6.0,Creature — Hydra,G,0.3,Creature,6,0.3
+omo,Hydroid Krasis,1,{X}{G}{U},2.0,Creature — Jellyfish Hydra Beast,GU,0.31,Creature,2,0.31
+omo,Island,2,,0.0,Basic Land — Island,U,,Land,Land,
+omo,Lair of the Hydra,1,,0.0,Land,G,0.36,Land,Land,0.36
+omo,Lazotep Quarry,1,,0.0,Land — Desert,,4.74,Land,Land,4.74
+omo,Lord of the Unreal,1,{U}{U},2.0,Creature — Human Wizard,U,0.39,Creature,2,0.39
+omo,Lumbering Falls,1,,0.0,Land,GU,0.25,Land,Land,0.25
+omo,Lush Oasis,1,,0.0,Land — Desert,GU,0.21,Land,Land,0.21
+omo,Mana Reflection,1,{4}{G}{G},6.0,Enchantment,G,3.02,Enchantment,6,3.02
+omo,Maze of Ith,1,,0.0,Land,,9.54,Land,Land,9.54
+omo,Maze's End,1,,0.0,Land,,0.34,Land,Land,0.34
+omo,Mirage Mirror,1,{3},3.0,Artifact,,0.37,Artifact,3,0.37
+omo,Murkfiend Liege,1,{2}{G/U}{G/U}{G/U},5.0,Creature — Horror,GU,3.63,Creature,5,3.63
+omo,Nimble Trapfinder,1,{1}{U},2.0,Creature — Human Rogue,U,0.19,Creature,2,0.19
+omo,Open the Way,1,{X}{G}{G},2.0,Sorcery,G,0.69,Sorcery,2,0.69
+omo,Oracle of Mul Daya,1,{3}{G},4.0,Creature — Elf Shaman,G,3.58,Creature,4,3.58
+omo,Overflowing Basin,1,,0.0,Land,GU,0.25,Land,Land,0.25
+omo,Planar Nexus,1,,0.0,Land,,9.93,Land,Land,9.93
+omo,Pongify,1,{U},1.0,Instant,U,2.83,Instant,1,2.83
+omo,Propaganda,1,{2}{U},3.0,Enchantment,U,3.03,Enchantment,3,3.03
+omo,Quandrix Campus,1,,0.0,Land,GU,0.25,Land,Land,0.25
+omo,Raise the Palisade,1,{4}{U},5.0,Sorcery,U,9.19,Sorcery,5,9.19
+omo,Rampaging Baloths,1,{4}{G}{G},6.0,Creature — Beast,G,0.36,Creature,6,0.36
+omo,Rampant Frogantua,1,{2}{G},3.0,Creature — Frog,G,1.91,Creature,3,1.91
+omo,Ramunap Excavator,1,{2}{G},3.0,Creature — Snake Cleric,G,4.98,Creature,3,4.98
+omo,Rapid Hybridization,1,{U},1.0,Instant,U,1.17,Instant,1,1.17
+omo,Reality Shift,1,{1}{U},2.0,Instant,U,0.32,Instant,2,0.32
+omo,Roaming Throne,1,{4},4.0,Artifact Creature — Golem,,54.26,Creature,4,54.26
+omo,Sage of the Maze,1,{2}{G},3.0,Creature — Elf Wizard,G,0.6,Creature,3,0.6
+omo,Sakura-Tribe Scout,1,{G},1.0,Creature — Snake Shaman Scout,G,3.47,Creature,1,3.47
+omo,Scavenger Grounds,1,,0.0,Land — Desert,,0.29,Land,Land,0.29
+omo,Scute Swarm,1,{2}{G},3.0,Creature — Insect,G,6.34,Creature,3,6.34
+omo,Seer's Sundial,1,{4},4.0,Artifact,,0.24,Artifact,4,0.24
+omo,Simic Guildgate,1,,0.0,Land — Gate,GU,0.22,Land,Land,0.22
+omo,Sol Ring,1,{1},1.0,Artifact,,1.58,Artifact,1,1.58
+omo,Spawning Kraken,1,{5}{U},6.0,Creature — Kraken,U,16.36,Creature,6,16.36
+omo,Sunken Palace,1,,0.0,Land — Cave,U,0.99,Land,Land,0.99
+omo,Swan Song,1,{U},1.0,Instant,U,11.63,Instant,1,11.63
+omo,Swarmyard,1,,0.0,Land,,6.18,Land,Land,6.18
+omo,Sylvan Library,1,{1}{G},2.0,Enchantment,G,28.96,Enchantment,2,28.96
+omo,Sylvan Scrying,1,{1}{G},2.0,Sorcery,G,0.3,Sorcery,2,0.3
+omo,Talon Gates of Madara,1,,0.0,Land — Gate,,15.37,Land,Land,15.37
+omo,"Tatyova, Benthic Druid",1,{3}{G}{U},5.0,Legendary Creature — Merfolk Druid,GU,0.25,Creature,5,0.25
+omo,Temple of Mystery,1,,0.0,Land,GU,0.36,Land,Land,0.36
+omo,Terastodon,1,{6}{G}{G},8.0,Creature — Elephant,G,0.37,Creature,7+,0.37
+omo,Thespian's Stage,1,,0.0,Land,,0.45,Land,Land,0.45
+omo,Thornwood Falls,1,,0.0,Land,GU,0.21,Land,Land,0.21
+omo,Titan of Littjara,1,{4}{U}{U},6.0,Creature — Illusion,U,4.19,Creature,6,4.19
+omo,"Toski, Bearer of Secrets",1,{3}{G},4.0,Legendary Creature — Squirrel,G,6.2,Creature,4,6.2
+omo,Tropical Island,1,,0.0,Land — Forest Island,GU,,Land,Land,
+omo,Urza's Mine,1,,0.0,Land — Urza's Mine,,1.46,Land,Land,1.46
+omo,Urza's Power Plant,1,,0.0,Land — Urza's Power-Plant,,2.12,Land,Land,2.12
+omo,Urza's Saga,1,,0.0,Enchantment Land — Urza's Saga,,41.7,Land,Land,41.7
+omo,Urza's Tower,1,,0.0,Land — Urza's Tower,,1.36,Land,Land,1.36
+omo,Vesuva,1,,0.0,Land,,4.56,Land,Land,4.56
+omo,Vivien Reid,1,{3}{G}{G},5.0,Legendary Planeswalker — Vivien,G,0.39,Planeswalker,5,0.39
+omo,Volatile Fault,1,,0.0,Land — Cave,,0.28,Land,Land,0.28
+omo,Whelming Wave,1,{2}{U}{U},4.0,Sorcery,U,1.03,Sorcery,4,1.03
+omo,Wilderness Reclamation,1,{3}{G},4.0,Enchantment,G,3.39,Enchantment,4,3.39
+omo,Yavimaya Coast,1,,0.0,Land,GU,0.4,Land,Land,0.4
+omo,"Yavimaya, Cradle of Growth",1,,0.0,Legendary Land,,13.64,Land,Land,13.64
+galadriel,Galadriel of Lothlórien,1,{1}{G}{U},3.0,Legendary Creature — Elf Noble,GU,0.34,Creature,3,0.34
+galadriel,"Aesi, Tyrant of Gyre Strait",1,{4}{G}{U},6.0,Legendary Creature — Serpent,GU,16.64,Creature,6,16.64
+galadriel,Aetherize,1,{3}{U},4.0,Instant,U,2.51,Instant,4,2.51
+galadriel,Aminatou's Augury,1,{6}{U}{U},8.0,Sorcery,U,0.38,Sorcery,7+,0.38
+galadriel,An Offer You Can't Refuse,1,{U},1.0,Instant,U,3.11,Instant,1,3.11
+galadriel,Arbor Elf,1,{G},1.0,Creature — Elf Druid,G,0.37,Creature,1,0.37
+galadriel,Arcane Signet,1,{2},2.0,Artifact,,0.83,Artifact,2,0.83
+galadriel,Arwen Undómiel,1,{G}{U},2.0,Legendary Creature — Elf Noble,GU,0.14,Creature,2,0.14
+galadriel,Arwen's Gift,1,{3}{U},4.0,Sorcery,U,0.18,Sorcery,4,0.18
+galadriel,Avenger of Zendikar,1,{5}{G}{G},7.0,Creature — Elemental,G,0.56,Creature,7+,0.56
+galadriel,Bala Ged Recovery // Bala Ged Sanctuary,1,{2}{G},3.0,Sorcery // Land,G,7.29,Sorcery,3,7.29
+galadriel,Beast Within,1,{2}{G},3.0,Instant,G,0.99,Instant,3,0.99
+galadriel,Birthday Escape,1,{U},1.0,Sorcery,U,0.16,Sorcery,1,0.16
+galadriel,Bombadil's Song,1,{1}{G},2.0,Instant,G,0.23,Instant,2,0.23
+galadriel,Breeding Pool,1,,0.0,Land — Forest Island,GU,6.75,Land,Land,6.75
+galadriel,Celeborn the Wise,1,{3}{G},4.0,Legendary Creature — Elf Noble,G,0.72,Creature,4,0.72
+galadriel,Command Tower,1,,0.0,Land,,0.29,Land,Land,0.29
+galadriel,Counterspell,1,{U}{U},2.0,Instant,U,3.58,Instant,2,3.58
+galadriel,Courser of Kruphix,1,{1}{G}{G},3.0,Enchantment Creature — Centaur,G,2.24,Creature,3,2.24
+galadriel,Craterhoof Behemoth,1,{5}{G}{G}{G},8.0,Creature — Beast,G,25.23,Creature,7+,25.23
+galadriel,Crystal Ball,1,{3},3.0,Artifact,,0.5,Artifact,3,0.5
+galadriel,Crystal Grotto,1,,0.0,Land,,0.31,Land,Land,0.31
+galadriel,"Elrond, Lord of Rivendell",1,{2}{U},3.0,Legendary Creature — Elf Noble,U,0.22,Creature,3,0.22
+galadriel,"Elrond, Master of Healing",1,{2}{G}{U},4.0,Legendary Creature — Elf Noble,GU,0.24,Creature,4,0.24
+galadriel,Elven Farsight,1,{G},1.0,Sorcery,G,0.18,Sorcery,1,0.18
+galadriel,Elvish Mariner,1,{2}{U},3.0,Creature — Elf Pilot,U,2.18,Creature,3,2.18
+galadriel,Elvish Mystic,1,{G},1.0,Creature — Elf Druid,G,4.99,Creature,1,4.99
+galadriel,Exploration,1,{G},1.0,Enchantment,G,26.05,Enchantment,1,26.05
+galadriel,Faceless Haven,1,,0.0,Snow Land,,0.28,Land,Land,0.28
+galadriel,Fall of Gil-galad,1,{1}{G},2.0,Enchantment — Saga,G,0.29,Enchantment,2,0.29
+galadriel,Foresee,1,{3}{U},4.0,Sorcery,U,0.23,Sorcery,4,0.23
+galadriel,Frostwalk Bastion,1,,0.0,Snow Land,,0.18,Land,Land,0.18
+galadriel,Fyndhorn Elves,1,{G},1.0,Creature — Elf Druid,G,1.49,Creature,1,1.49
+galadriel,Genesis Hydra,1,{X}{G}{G},2.0,Creature — Plant Hydra,G,0.43,Creature,2,0.43
+galadriel,Genesis Wave,1,{X}{G}{G}{G},3.0,Sorcery,G,0.4,Sorcery,3,0.4
+galadriel,"Glorfindel, Dauntless Rescuer",1,{2}{G},3.0,Legendary Creature — Elf Noble,G,0.23,Creature,3,0.23
+galadriel,Growth Spiral,1,{G}{U},2.0,Instant,GU,0.28,Instant,2,0.28
+galadriel,Heroic Intervention,1,{1}{G},2.0,Instant,G,16.06,Instant,2,16.06
+galadriel,Hinterland Harbor,1,,0.0,Land,GU,0.28,Land,Land,0.28
+galadriel,In Search of Greatness,1,{G}{G},2.0,Enchantment,G,0.42,Enchantment,2,0.42
+galadriel,Joint Exploration,1,{1}{U},2.0,Instant,GU,0.34,Instant,2,0.34
+galadriel,Lórien Revealed,1,{3}{U}{U},5.0,Sorcery,U,7.14,Sorcery,5,7.14
+galadriel,Lost Isle Calling,1,{1}{U},2.0,Enchantment,U,0.27,Enchantment,2,0.27
+galadriel,Lothlórien Lookout,1,{1}{G},2.0,Creature — Elf Scout,G,2.31,Creature,2,2.31
+galadriel,Lotus Cobra,1,{1}{G},2.0,Creature — Snake,G,5.92,Creature,2,5.92
+galadriel,Marit Lage's Slumber,1,{1}{U},2.0,Legendary Snow Enchantment,U,0.53,Enchantment,2,0.53
+galadriel,Mouth of Ronom,1,,0.0,Snow Land,,1.53,Land,Land,1.53
+galadriel,Mystic Speculation,1,{U},1.0,Sorcery,U,3.38,Sorcery,1,3.38
+galadriel,Nimrodel Watcher,1,{1}{U},2.0,Creature — Elf Scout,U,2.14,Creature,2,2.14
+galadriel,"Nissa, Steward of Elements",1,{X}{G}{U},2.0,Legendary Planeswalker — Nissa,GU,0.39,Planeswalker,2,0.39
+galadriel,Opt,1,{U},1.0,Instant,U,0.27,Instant,1,0.27
+galadriel,Palantír of Orthanc,1,{3},3.0,Legendary Artifact,,13.7,Artifact,3,13.7
+galadriel,Preordain,1,{U},1.0,Sorcery,U,0.73,Sorcery,1,0.73
+galadriel,Prognostic Sphinx,1,{3}{U}{U},5.0,Creature — Sphinx,U,0.3,Creature,5,0.3
+galadriel,Rampaging Baloths,1,{4}{G}{G},6.0,Creature — Beast,G,0.67,Creature,6,0.67
+galadriel,Reclamation Sage,1,{2}{G},3.0,Creature — Elf Shaman,G,0.38,Creature,3,0.38
+galadriel,Retreat to Coralhelm,1,{2}{U},3.0,Enchantment,U,0.76,Enchantment,3,0.76
+galadriel,Rimewood Falls,1,,0.0,Snow Land — Forest Island,GU,0.4,Land,Land,0.4
+galadriel,Rivendell,1,,0.0,Legendary Land,U,1.08,Land,Land,1.08
+galadriel,Scrying Sheets,1,,0.0,Snow Land,,4.55,Land,Land,4.55
+galadriel,Scute Swarm,1,{2}{G},3.0,Creature — Insect,G,7.01,Creature,3,7.01
+galadriel,Season of Growth,1,{1}{G},2.0,Enchantment,G,0.22,Enchantment,2,0.22
+galadriel,Serum Visions,1,{U},1.0,Sorcery,U,1.85,Sorcery,1,1.85
+galadriel,Snow-Covered Forest,11,,0.0,Basic Snow Land — Forest,G,0.92,Land,Land,10.120000000000001
+galadriel,Snow-Covered Island,13,,0.0,Basic Snow Land — Island,U,1.26,Land,Land,16.38
+galadriel,Sol Ring,1,{1},1.0,Artifact,,1.84,Artifact,1,1.84
+galadriel,Song of Eärendil,1,{3}{G}{U},5.0,Enchantment — Saga,GU,0.33,Enchantment,5,0.33
+galadriel,Soothing of Sméagol,1,{1}{U},2.0,Instant,U,0.17,Instant,2,0.17
+galadriel,Stormwing Entity,1,{3}{U}{U},5.0,Creature — Elemental,U,0.28,Creature,5,0.28
+galadriel,Surrak and Goreclaw,1,{4}{G}{G},6.0,Legendary Creature — Human Bear,G,7.39,Creature,6,7.39
+galadriel,Swan Song,1,{U},1.0,Instant,U,13.26,Instant,1,13.26
+galadriel,"Tatyova, Benthic Druid",1,{3}{G}{U},5.0,Legendary Creature — Merfolk Druid,GU,0.29,Creature,5,0.29
+galadriel,"Thassa, God of the Sea",1,{2}{U},3.0,Legendary Enchantment Creature — God,U,6.37,Creature,3,6.37
+galadriel,The Grey Havens,1,,0.0,Legendary Land,,0.26,Land,Land,0.26
+galadriel,The Temporal Anchor,1,{3}{U}{U}{U},6.0,Legendary Artifact,U,0.29,Artifact,6,0.29
+galadriel,Tireless Provisioner,1,{2}{G},3.0,Creature — Elf Scout,G,3.58,Creature,3,3.58
+galadriel,Tireless Tracker,1,{2}{G},3.0,Creature — Human Scout,G,0.34,Creature,3,0.34
+galadriel,Yavimaya Coast,1,,0.0,Land,GU,0.43,Land,Land,0.43
