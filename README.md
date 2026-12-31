@@ -6,7 +6,7 @@ My first Python project. It reads a Magic: The Gathering Commander decklist, pul
 
 - [x] Fetch a single card: name, mana cost, mana value, type and price
 - [x] Read a decklist and fetch every card while respecting Scryfall's rate limit
-- [ ] Build a pandas DataFrame and save it as a CSV
+- [x] Build a pandas DataFrame and save it as a CSV
 - [ ] Analyze the deck: mana curve, colors, card types and total price
 - [ ] Chart the results with matplotlib
 - [ ] Compare two decks and export a CSV for Power BI
